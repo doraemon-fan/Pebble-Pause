@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Base Pebble (Sky Blue) -->
+    <path
+        android:fillColor="#6EC6FF"
+        android:pathData="M28,72 C28,63 39,58 54,58 C69,58 80,63 80,72 C80,80 69,84 54,84 C39,84 28,80 28,72 Z" />
+    <!-- Middle Pebble (Mint Green) -->
+    <path
+        android:fillColor="#7CE0C3"
+        android:pathData="M34,53 C34,45 43,41 54,41 C65,41 74,45 74,53 C74,60 65,63 54,63 C43,63 34,60 34,53 Z" />
+    <!-- Top Pebble (Sunshine Yellow) -->
+    <path
+        android:fillColor="#FFD95A"
+        android:pathData="M41,35 C41,28 47,25 54,25 C61,25 67,28 67,35 C67,41 61,44 54,44 C47,44 41,41 41,35 Z" />
+    <!-- Friendly Spark Accent (Coral) -->
+    <path
+        android:fillColor="#FF7B72"
+        android:pathData="M74,30 C76,27 79,27 80,30 C81,33 78,36 75,35 C73,34 73,32 74,30 Z" />
+</vector>

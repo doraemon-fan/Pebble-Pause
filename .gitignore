@@ -1,0 +1,10 @@
+# Gradle & Android Studio
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# Large research APK binary (keep local only)
+*.apk
